@@ -1,0 +1,16 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uilds/
+/[Ll]ogs/
+/UserSettings/
+.vs/
+.idea/
+*.csproj.user
+*.sln
+__pycache__/
+*.apk
+*.keystore
+*.jks
+Tests/bin/
+Tests/obj/

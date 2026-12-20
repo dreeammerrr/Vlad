@@ -1,0 +1,293 @@
+# Northfall. Источники и лицензии
+
+## Poly Haven
+
+Все перечисленные ниже ресурсы предоставлены под [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Условия Poly Haven](https://polyhaven.com/license). Использованы 1K-карты. Исходные glTF преобразованы в сетки с UV и нормалями. У предметов отделены варианты, изменены масштаб и опорные точки, у части сеток уменьшено число треугольников. Для URP металличность перенесена в красный канал, обратная шероховатость в альфа-канал. У растительности добавлена маска прозрачности. Сетка пихты собственная, с корой и хвоей из Fir Tree 01.
+
+| В проекте | Источник | Авторы |
+| --- | --- | --- |
+| Pistol | [Service Pistol](https://polyhaven.com/a/service_pistol) | Mateusz Sadek |
+| Axe | [Wooden Axe 02](https://polyhaven.com/a/wooden_axe_02) | Ulan Cabanilla |
+| Hammer | [Sledgehammer 01](https://polyhaven.com/a/sledgehammer_01) | Dylan Guzman |
+| Boulder | [Rock 07](https://polyhaven.com/a/rock_07) | Jenelle van Heerden |
+| Case | [Old Military Crate](https://polyhaven.com/a/old_military_crate) | Jack Mava |
+| Drum | [Barrel 03](https://polyhaven.com/a/barrel_03) | Serhii Khromov |
+| Fern | [Fern 02](https://polyhaven.com/a/fern_02) | Rob Tuytel, Rico Cilliers |
+| Grass | [Grass Medium 01](https://polyhaven.com/a/grass_medium_01) | Rob Tuytel, Rico Cilliers |
+| Bark/Needle | [Fir Tree 01](https://polyhaven.com/a/fir_tree_01) | Rob Tuytel, Rico Cilliers |
+| Log | [Dead Tree Trunk](https://polyhaven.com/a/dead_tree_trunk) | Rob Tuytel |
+| Field | [Grass Ground](https://polyhaven.com/a/grass_ground) | Charlotte Baglioni |
+| Cliff | [Rock Face 03](https://polyhaven.com/a/rock_face_03) | Dario Barresi, Rico Cilliers |
+| Beach | [Coast Sand 01](https://polyhaven.com/a/coast_sand_01) | Rob Tuytel |
+| Rust | [Rusty Corrugated Iron](https://polyhaven.com/a/rusty_corrugated_iron) | Charlotte Baglioni |
+| Timber | [Brown Planks 04](https://polyhaven.com/a/brown_planks_04) | Rob Tuytel |
+| Cement | [Concrete Wall 003](https://polyhaven.com/a/concrete_wall_003) | Dimitrios Savva, Rico Cilliers |
+| Glove | [Fabric Leather 01](https://polyhaven.com/a/fabric_leather_01) | Rob Tuytel |
+| Cloth | [Denim Fabric 03](https://polyhaven.com/a/denim_fabric_03) | colormass, Rico Cilliers |
+
+## Животные
+
+[Fox в Khronos glTF Sample Assets](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Fox). PixelMannen, 2014, модель под CC0. tomkranis, 2014, скелет и анимации под [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). @AsoboStudio и @scurest, 2017, конвертация glTF под [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Изменены масштаб и ориентация. Три цикла Run, Walk и Survey пересчитаны в 56 поз с интерполяцией. Исходная атрибуция сохранена в Licenses/Fox.md.
+
+## Звуки
+
+- rubberduck, [80 CC0 RPG SFX](https://opengameart.org/content/80-cc0-rpg-sfx), CC0. Включены wood_01, stones_02, metal_02, item_wood_01, creature_hurt_02.
+- rubberduck, [50 CC0 Sci-Fi SFX](https://opengameart.org/content/50-cc0-sci-fi-sfx), CC0. Включены shoot_01 и explosion_02. Они воспроизводятся вместе для выстрела.
+- congusbongus, [Footsteps on different surfaces](https://opengameart.org/content/footsteps-on-different-surfaces), оригинал swuing, [footstep-grass.wav](https://freesound.org/people/swuing/sounds/38874/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Сохранены три файла grass/0.ogg, 1.ogg, 2.ogg без перекодирования, перенесены в Assets/Audio.
+- wind.ogg синтезирован для проекта из фильтрованного розового шума.
+
+## Интерфейс
+
+- [Lucide Static 0.468.0](https://www.npmjs.com/package/lucide-static/v/0.468.0), Lucide contributors, Cole Bemis. SVG переведены в одноцветные PNG. Лицензии ISC и MIT приведены в Licenses/Lucide.txt и Licenses/Feather.txt.
+- [Noto Sans Bold](https://github.com/notofonts/latin-greek-cyrillic), Google, SIL Open Font License 1.1. Использован неизменённый TTF из Debian fonts-noto-core. Текст лицензии в Licenses/Noto.txt.
+- Пиктограммы пистолета, патронов, кольца и диска, градиент, формы построек, дрон, перчатки и рукава созданы для проекта.
+
+Пакеты Unity распространяются отдельно через Unity Package Manager по лицензиям соответствующих пакетов. Внешние ассеты из коммерческих наборов, Rust или Oxide в проект не включались.
+
+
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+
+The MIT License (MIT)
+
+Copyright (c) 2013-2023 Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Noto
+Upstream-Contact: https://github.com/googlei18n/noto-fonts/issues
+ http://groups.google.com/group/noto-font
+Source: https://github.com/googlei18n/noto-fonts
+
+Files: *
+Copyright:
+  2010,2012-2020, Google Inc.
+  2015-2020, Google LLC.
+License-Grant:
+ This Font Software is licensed under the SIL Open Font License,
+ Version 1.1.
+License: OFL-1.1
+
+Files:
+ debian/*
+Copyright:
+  2013-2020, Jonas Smedegaard <dr@jones.dk>
+  2020, Purism, SPC
+  2013, Vasudev Kamath <kamathvasudev@gmail.com>
+License-Grant:
+ This program is free software;
+ you can redistribute it and/or modify it
+ under the terms of the GNU General Public License
+ as published by the Free Software Foundation;
+ either version 3, or (at your option) any later version.
+License: GPL-3+
+
+Files:
+ debian/NotoMono/NotoMono-Regular.ttf
+Copyright:
+  2007, Google Inc.
+License-Grant:
+ This Font Software is licensed under the SIL Open Font License,
+ Version 1.1.
+License: OFL-1.1
+
+License: OFL-1.1
+ PREAMBLE
+ .
+ The goals of the Open Font License (OFL) are to stimulate
+ worldwide development of collaborative font projects,
+ to support the font creation efforts
+ of academic and linguistic communities,
+ and to provide a free and open framework
+ in which fonts may be shared and improved
+ in partnership with others.
+ .
+ The OFL allows the licensed fonts to be used, studied,
+ modified and redistributed freely
+ as long as they are not sold by themselves.
+ The fonts, including any derivative works,
+ can be bundled, embedded,
+ redistributed and/or sold with any software
+ provided that any reserved names are not used
+ by derivative works.
+ The fonts and derivatives, however,
+ cannot be released under any other type of license.
+ The requirement for fonts to remain under this license
+ does not apply to any document
+ created using the fonts or their derivatives.
+ .
+ DEFINITIONS
+ .
+ "Font Software" refers to the set of files
+ released by the Copyright Holder(s) under this license
+ and clearly marked as such.
+ This may include source files, build scripts and documentation.
+ .
+ "Reserved Font Name" refers to any names specified as such
+ after the copyright statement(s).
+ .
+ "Original Version" refers to the collection
+ of Font Software components
+ as distributed by the Copyright Holder(s).
+ .
+ "Modified Version" refers to any derivative
+ made by adding to, deleting, or substituting --
+ in part or in whole --
+ any of the components of the Original Version,
+ by changing formats
+ or by porting the Font Software to a new environment.
+ .
+ "Author" refers to any designer, engineer, programmer,
+ technical writer or other person
+ who contributed to the Font Software.
+ .
+ PERMISSION & CONDITIONS
+ .
+ Permission is hereby granted, free of charge,
+ to any person obtaining a copy of the Font Software,
+ to use, study, copy, merge, embed, modify, redistribute,
+ and sell modified and unmodified copies of the Font Software,
+ subject to the following conditions:
+ .
+ 1) Neither the Font Software nor any of its individual components,
+ in Original or Modified Versions,
+ may be sold by itself.
+ .
+ 2) Original or Modified Versions of the Font Software
+ may be bundled, redistributed and/or sold with any software,
+ provided that each copy contains the above copyright notice
+ and this license.
+ These can be included either as stand-alone text files,
+ human-readable headers or in the appropriate
+ machine-readable metadata fields within text or binary files
+ as long as those fields can be easily viewed by the user.
+ .
+ 3) No Modified Version of the Font Software may use
+ the Reserved Font Name(s)
+ unless explicit written permission is granted
+ by the corresponding Copyright Holder.
+ This restriction only applies to the primary font name
+ as presented to the users.
+ .
+ 4) The name(s) of the Copyright Holder(s)
+ or the Author(s) of the Font Software
+ shall not be used to promote,
+ endorse or advertise any Modified Version,
+ except to acknowledge the contribution(s)
+ of the Copyright Holder(s) and the Author(s)
+ or with their explicit written permission.
+ .
+ 5) The Font Software,
+ modified or unmodified, in part or in whole,
+ must be distributed entirely under this license,
+ and must not be distributed under any other license.
+ The requirement for fonts to remain under this license
+ does not apply to any document
+ created using the Font Software.
+ .
+ TERMINATION
+ .
+ This license becomes null and void
+ if any of the above conditions are not met.
+ .
+ DISCLAIMER
+ .
+ THE FONT SOFTWARE IS PROVIDED "AS IS",
+ WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+ INCLUDING BUT NOT LIMITED TO
+ ANY WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+ OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT.
+ IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE
+ FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+ INCLUDING ANY GENERAL, SPECIAL, INDIRECT,
+ INCIDENTAL, OR CONSEQUENTIAL DAMAGES,
+ WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ ARISING FROM, OUT OF THE USE OR INABILITY TO USE
+ THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.
+
+License: GPL-3+
+License-Reference: /usr/share/common-licenses/GPL-3
+
+
+Derived from footstep-grass.wav by swuing
+https://freesound.org/people/swuing/sounds/38874/
+
+http://creativecommons.org/licenses/by/3.0/
+
+# Fox
+
+<!-- This file is auto-generated by modelmetadata. Do not edit by hand. -->
+
+## Tags
+
+[core](../Models-core.md), [testing](../Models-testing.md)
+
+## Summary
+
+Multiple animations cycles: Survey, Walk, Run.
+
+## Operations
+
+* [Display](https://github.khronos.org/glTF-Sample-Viewer-Release/?model=https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/./Models/Fox/glTF-Binary/Fox.glb) in SampleViewer
+* [Download GLB](https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/./Models/Fox/glTF-Binary/Fox.glb)
+* [Model Directory](./)
+
+## Screenshot
+
+![screenshot](screenshot/screenshot.jpg)
+
+## Description
+
+This model demonstrates animated rigging with three different animation cycles: Survey, Walk, and Run.  These animations all drive the same joints, so for this model, only one animation should be active at any given time.  glTF [specifies](https://github.com/KhronosGroup/glTF/tree/master/specification/2.0#animations) that the client implementation may choose when to play any of the available animations.
+
+glTF conversion [by @AsoboStudio and @scurest](https://github.com/KhronosGroup/glTF-Sample-Models/pull/150#issuecomment-406300118)
+
+
+## Legal
+
+&copy; 2014, Public. [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/legalcode)
+
+ - PixelMannen for Model
+
+&copy; 2014, tomkranis. [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/legalcode)
+
+ - tomkranis for Rigging & Animation
+
+&copy; 2017, @AsoboStudio and @scurest. [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/legalcode)
+
+ - @AsoboStudio and @scurest for Conversion to glTF
+
+<!-- This file is auto-generated by modelmetadata. Do not edit by hand. -->
